@@ -2,7 +2,7 @@
 # Discord: kotyk_ua
 
 pkgname=clegendarylauncher-bin
-pkgver=1.1.3
+pkgver=1.1.4
 pkgrel=1
 pkgdesc='CLegendaryLauncher (prebuilt Linux AppImage repackaged for pacman)'
 arch=('x86_64')
@@ -11,11 +11,11 @@ license=('GPL-3.0-only')
 depends=('glibc' 'gcc-libs' 'zlib' 'icu' 'openssl' 'fontconfig' 'libx11' 'libxcb')
 options=('!strip' '!debug')
 
-_appimage='CLegendaryLauncher-x64.AppImage'
-source=("${_appimage}::https://github.com/WER-CORE/CL-Win-Edition--Update/releases/download/v${pkgver}/${_appimage}" 'LICENSE')
+_appimage="CLegendaryLauncher-${pkgver}-x64.AppImage"
+source=("${_appimage}::https://github.com/WER-CORE/CL-Win-Edition--Update/releases/download/v${pkgver}/CLegendaryLauncher-x64.AppImage" 'LICENSE')
 noextract=("${_appimage}")
 
-sha256sums=('c4a47ceaac63435bc95ec35f008b1a51828b1b4760e0ceb107a0b179270a5e0a'
+sha256sums=('c5379ceae22b327bbb2ab932c132f9d483b61a7de1d304cd635896b557a75be3'
             'ff9eb3cd9421cc3eb2fe994b708d322a2a0cd79efff780f2ab5932f839daedde')
 
 prepare() {

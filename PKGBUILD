@@ -1,5 +1,4 @@
-# Maintainer: KotykUA <241644333+kotykua@users.noreply.github.com>
-# GitHub: https://github.com/kotykua
+# Maintainer: KotykUA
 # Discord: kotyk_ua
 
 pkgname=clegendarylauncher-bin

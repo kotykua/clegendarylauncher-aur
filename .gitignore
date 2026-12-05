@@ -1,0 +1,84 @@
+# ==============================
+# Arch Linux / AUR
+# ==============================
+/src/
+/pkg/
+*.pkg.tar
+*.pkg.tar.*
+*.src.tar.*
+*.log
+
+# ==============================
+# Downloaded binaries & archives
+# ==============================
+*.AppImage
+*.appimage
+*.exe
+*.msi
+*.deb
+*.rpm
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tar.xz
+*.tar.zst
+*.tgz
+
+# ==============================
+# Build & cache
+# ==============================
+/build/
+/dist/
+/.cache/
+/tmp/
+*.tmp
+*.temp
+
+# ==============================
+# Editors & IDEs
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.backup
+*~
+
+# ==============================
+# Operating systems
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.directory
+
+# ==============================
+# Credentials & secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials.json
+secrets.json
+id_rsa
+id_ed25519
+
+# ==============================
+# Required AUR files
+# ==============================
+!PKGBUILD
+!.SRCINFO
+!.gitignore
+!LICENSE
+!README.md
+!*.install
+!*.patch
+!*.desktop

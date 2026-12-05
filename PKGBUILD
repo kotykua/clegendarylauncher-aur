@@ -1,4 +1,6 @@
-# Maintainer: aquafish <tarasfed2016@gmail.com>
+# Maintainer: KotykUA <241644333+kotykua@users.noreply.github.com>
+# GitHub: https://github.com/kotykua
+# Discord: kotyk_ua
 
 pkgname=clegendarylauncher-bin
 pkgver=1.1.3
@@ -14,10 +16,8 @@ _appimage='CLegendaryLauncher-x64.AppImage'
 source=("${_appimage}::https://github.com/WER-CORE/CL-Win-Edition--Update/releases/download/v${pkgver}/${_appimage}" 'LICENSE')
 noextract=("${_appimage}")
 
-sha256sums=(
-    'c4a47ceaac63435bc95ec35f008b1a51828b1b4760e0ceb107a0b179270a5e0a'
-    'ff9eb3cd9421cc3eb2fe994b708d322a2a0cd79efff780f2ab5932f839daedde'
-)
+sha256sums=('c4a47ceaac63435bc95ec35f008b1a51828b1b4760e0ceb107a0b179270a5e0a'
+            'ff9eb3cd9421cc3eb2fe994b708d322a2a0cd79efff780f2ab5932f839daedde')
 
 prepare() {
     cd "${srcdir}"
